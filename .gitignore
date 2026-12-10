@@ -23,4 +23,4 @@ Desktop.ini
 # Local invoice PDFs and project downloads
 *.pdf
 /forma-invoice*.zip
-/README.md
+
