@@ -1,0 +1,26 @@
+# Dependencies, build output, and test artifacts
+node_modules/
+dist/
+coverage/
+.vite/
+.npm/
+*.tsbuildinfo
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs, editor settings, and operating system files
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local invoice PDFs and project downloads
+*.pdf
+/forma-invoice*.zip
+/README.md
